@@ -91,10 +91,10 @@
     "trigger": 232.64
   },
   "ADSK::bull_flag": {
-    "invalid_below": 229.51485,
+    "invalid_below": 231.06130000000002,
     "monitored_until": null,
     "state": "absent",
-    "trigger": 259.675
+    "trigger": 254.706
   },
   "ADSK::cup_with_handle": {
     "invalid_below": 229.51485,
@@ -103,12 +103,12 @@
     "trigger": 262.98
   },
   "ADSK::double_bottom": {
-    "invalid_below": 240.94085,
+    "invalid_below": 231.06130000000002,
     "last_alert_at": "2026-06-08T19:44:52.846701+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
-    "state": "forming",
+    "state": "absent",
     "trigger": 262.98
   },
   "ADSK::high_tight_pullback": {
@@ -247,13 +247,13 @@
     "trigger": 491.12
   },
   "AMD::double_bottom": {
-    "invalid_below": 529.193811,
+    "invalid_below": 445.29879999999997,
     "last_alert_at": "2026-05-04T16:06:31.681550+00:00",
     "last_alert_score": 0.0,
     "last_alert_type": "failed",
     "monitored_until": null,
-    "state": "forming",
-    "trigger": 579.18
+    "state": "absent",
+    "trigger": 522.41
   },
   "AMD::high_tight_pullback": {
     "invalid_below": 552.1614500000001,
@@ -262,10 +262,10 @@
     "trigger": 579.18
   },
   "AMD::inverse_head_shoulders": {
-    "invalid_below": 417.671126,
+    "invalid_below": 364.844,
     "monitored_until": null,
-    "state": "forming",
-    "trigger": 515.62
+    "state": "extended",
+    "trigger": 437.32
   },
   "AMD::vcp": {
     "invalid_below": 495.06100000000004,
@@ -517,6 +517,12 @@
     "state": "absent",
     "trigger": 47.93
   },
+  "ASX::breakout_retest_hold": {
+    "invalid_below": 35.03115,
+    "monitored_until": "2026-12-11T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 35.3799
+  },
   "ASX::bull_flag": {
     "invalid_below": 36.9990625,
     "state": "absent",
@@ -538,9 +544,9 @@
     "trigger": 42.77
   },
   "ASX::high_tight_pullback": {
-    "invalid_below": 31.155549999999998,
+    "invalid_below": 34.854225,
     "state": "forming",
-    "trigger": 33.378
+    "trigger": 36.305
   },
   "ASX::inverse_head_shoulders": {
     "invalid_below": 29.79625,
@@ -1485,13 +1491,13 @@
     "trigger": 27.0
   },
   "FLY::double_bottom": {
-    "invalid_below": 22.7338,
+    "invalid_below": 21.325249999999997,
     "last_alert_at": "2026-06-05T16:34:26.987711+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
-    "state": "forming",
-    "trigger": 27.0
+    "state": "candidate",
+    "trigger": 23.045
   },
   "FLY::high_tight_pullback": {
     "invalid_below": 21.655816,
@@ -2146,9 +2152,10 @@
     "trigger": 1582.45
   },
   "KLAC::breakout_retest_hold": {
-    "invalid_below": 144.21329999999998,
-    "state": "candidate",
-    "trigger": 147.7183
+    "invalid_below": 151.0839,
+    "monitored_until": "2026-12-11T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 153.67
   },
   "KLAC::bull_flag": {
     "invalid_below": 124.3267,
@@ -2162,17 +2169,17 @@
   },
   "KLAC::double_bottom": {
     "invalid_below": 139.7124,
-    "monitored_until": null,
-    "state": "absent",
+    "monitored_until": "2026-12-11T21:00:00+00:00",
+    "state": "setup",
     "trigger": 153.67
   },
   "KLAC::high_tight_pullback": {
-    "invalid_below": 143.48495,
+    "invalid_below": 150.32085,
     "last_alert_at": "2026-06-15T21:48:19.468495+00:00",
     "last_alert_score": 71.33,
     "last_alert_type": "watch",
     "state": "forming",
-    "trigger": 153.67
+    "trigger": 156.9
   },
   "KLAC::inverse_head_shoulders": {
     "invalid_below": 124.3267,
@@ -3500,10 +3507,10 @@
     "trigger": 74.92
   },
   "POWI::breakout_retest_hold": {
-    "invalid_below": 41.228550000000006,
-    "monitored_until": "2026-11-27T18:00:00+00:00",
+    "invalid_below": 42.57,
+    "monitored_until": "2026-12-11T21:00:00+00:00",
     "state": "setup",
-    "trigger": 41.69
+    "trigger": 43.5
   },
   "POWI::bull_flag": {
     "invalid_below": 38.4741,
@@ -3511,18 +3518,18 @@
     "trigger": 44.46
   },
   "POWI::double_bottom": {
-    "invalid_below": 41.39955,
+    "invalid_below": 42.355,
     "last_alert_at": "2026-06-05T19:01:37.497869+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
     "state": "forming",
-    "trigger": 47.645
+    "trigger": 46.08
   },
   "POWI::high_tight_pullback": {
-    "invalid_below": 78.57345,
+    "invalid_below": 42.355,
     "state": "forming",
-    "trigger": 84.4599
+    "trigger": 46.08
   },
   "POWI::vcp": {
     "invalid_below": 65.47295,
@@ -4602,6 +4609,11 @@
     "state": "invalidated",
     "trigger": 338.88
   },
+  "VRT::breakout_retest_hold": {
+    "invalid_below": 204.11088587999998,
+    "state": "forming",
+    "trigger": 206.38
+  },
   "VRT::bull_flag": {
     "invalid_below": 184.121125,
     "state": "absent",
@@ -4623,9 +4635,9 @@
     "trigger": 214.49
   },
   "VRT::high_tight_pullback": {
-    "invalid_below": 193.5131,
+    "invalid_below": 203.08002281999998,
     "state": "forming",
-    "trigger": 214.49
+    "trigger": 211.975
   },
   "VRT::inverse_head_shoulders": {
     "invalid_below": 223.5359,
@@ -4690,9 +4702,9 @@
     "trigger": 76.23
   },
   "VSH::ascending_triangle": {
-    "invalid_below": 25.5706,
-    "state": "invalidated",
-    "trigger": 30.39
+    "invalid_below": 19.96595,
+    "state": "forming",
+    "trigger": 27.03
   },
   "VSH::base_on_base": {
     "invalid_below": 29.235588,
@@ -4705,21 +4717,15 @@
     "trigger": 28.59
   },
   "VSH::double_bottom": {
-    "invalid_below": 25.225849999999998,
-    "monitored_until": "2026-11-19T21:00:00+00:00",
-    "state": "breakout_confirmed",
-    "trigger": 28.59
+    "invalid_below": 24.413225,
+    "monitored_until": null,
+    "state": "breakout_failed",
+    "trigger": 27.03
   },
   "VSH::high_tight_pullback": {
-    "invalid_below": 39.247325,
+    "invalid_below": 24.684099999999997,
     "state": "forming",
-    "trigger": 41.99
-  },
-  "VSH::inverse_head_shoulders": {
-    "invalid_below": 21.0987,
-    "monitored_until": "2026-11-19T21:00:00+00:00",
-    "state": "breakout_confirmed",
-    "trigger": 28.59
+    "trigger": 27.03
   },
   "VSH::vcp": {
     "invalid_below": 30.6335,
