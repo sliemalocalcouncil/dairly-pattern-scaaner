@@ -1651,18 +1651,18 @@
     "trigger": 49.425
   },
   "GFS::bull_flag": {
-    "invalid_below": 35.4206,
+    "invalid_below": 35.25315,
     "state": "absent",
-    "trigger": 41.015
+    "trigger": 38.99
   },
   "GFS::double_bottom": {
-    "invalid_below": 37.577749999999995,
+    "invalid_below": 35.25315,
     "last_alert_at": "2026-07-24T19:40:04.823919+00:00",
     "last_alert_score": 46.72,
     "last_alert_type": "failed",
     "monitored_until": null,
     "state": "forming",
-    "trigger": 44.065
+    "trigger": 38.99
   },
   "GFS::high_tight_pullback": {
     "invalid_below": 45.79265,
@@ -1806,7 +1806,7 @@
     "trigger": 238.45
   },
   "HON::cup_with_handle": {
-    "invalid_below": 220.71486,
+    "invalid_below": 214.01095,
     "state": "forming",
     "trigger": 238.45
   },
@@ -3177,9 +3177,9 @@
     "trigger": 69.7167
   },
   "OMER::bull_flag": {
-    "invalid_below": 12.93305,
-    "state": "absent",
-    "trigger": 14.73
+    "invalid_below": 14.6568,
+    "state": "forming",
+    "trigger": 15.335
   },
   "OMER::double_bottom": {
     "invalid_below": 13.93775,
@@ -3346,15 +3346,15 @@
     "trigger": 370.0
   },
   "PANW::bull_flag": {
-    "invalid_below": 419.01899999999995,
+    "invalid_below": 414.18265,
     "monitored_until": null,
     "state": "absent",
-    "trigger": 481.24
+    "trigger": 466.98
   },
   "PANW::double_bottom": {
-    "invalid_below": 419.01899999999995,
+    "invalid_below": 414.18265,
     "state": "forming",
-    "trigger": 481.24
+    "trigger": 458.42
   },
   "PANW::high_tight_pullback": {
     "invalid_below": 338.27855,
@@ -3454,16 +3454,10 @@
     "state": "forming",
     "trigger": 184.8851
   },
-  "PLTR::breakout_retest_hold": {
-    "invalid_below": 172.5372,
-    "monitored_until": "2026-12-16T21:00:00+00:00",
-    "state": "setup",
-    "trigger": 174.17
-  },
   "PLTR::bull_flag": {
-    "invalid_below": 141.43615,
+    "invalid_below": 170.51335,
     "state": "absent",
-    "trigger": 167.13
+    "trigger": 192.22
   },
   "PLTR::cup_with_handle": {
     "invalid_below": 126.74980000000001,
@@ -3471,13 +3465,13 @@
     "trigger": 136.88
   },
   "PLTR::double_bottom": {
-    "invalid_below": 166.7507485,
+    "invalid_below": 172.86799249999999,
     "last_alert_at": "2026-04-29T16:00:09.813468+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
     "state": "forming",
-    "trigger": 184.8851
+    "trigger": 192.22
   },
   "PLTR::high_tight_pullback": {
     "invalid_below": 171.6658,
