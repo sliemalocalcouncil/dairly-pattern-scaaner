@@ -276,23 +276,24 @@
     "trigger": 7.79
   },
   "AMPX::breakout_retest_hold": {
-    "invalid_below": 12.414599999999998,
-    "state": "candidate",
-    "trigger": 12.69
+    "invalid_below": 7.8012,
+    "monitored_until": "2027-01-05T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 7.915
   },
   "AMPX::bull_flag": {
-    "invalid_below": 6.407425,
-    "state": "absent",
-    "trigger": 8.835
+    "invalid_below": 7.7618,
+    "state": "forming",
+    "trigger": 9.225
   },
   "AMPX::double_bottom": {
-    "invalid_below": 7.2102,
+    "invalid_below": 7.0329,
     "last_alert_at": "2026-05-07T16:09:55.465156+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
-    "monitored_until": null,
-    "state": "forming",
-    "trigger": 7.7
+    "monitored_until": "2027-01-05T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 7.915
   },
   "AMPX::high_tight_pullback": {
     "invalid_below": 9.22945,
@@ -343,7 +344,7 @@
   "APH::ascending_triangle": {
     "invalid_below": 75.16535,
     "monitored_until": null,
-    "state": "absent",
+    "state": "forming",
     "trigger": 80.36
   },
   "APH::base_on_base": {
@@ -707,15 +708,15 @@
     "trigger": 40.5
   },
   "AXTI::bull_flag": {
-    "invalid_below": 30.97825,
+    "invalid_below": 32.16025,
     "state": "absent",
-    "trigger": 36.1999
+    "trigger": 41.7499
   },
   "AXTI::double_bottom": {
     "invalid_below": 30.840349999999997,
     "monitored_until": null,
-    "state": "forming",
-    "trigger": 35.9
+    "state": "absent",
+    "trigger": 41.7499
   },
   "AXTI::high_tight_pullback": {
     "invalid_below": 40.385,
@@ -749,10 +750,10 @@
     "trigger": 241.0895
   },
   "BA::double_bottom": {
-    "invalid_below": 145.752026,
+    "invalid_below": 154.95035,
     "monitored_until": null,
-    "state": "forming",
-    "trigger": 154.18
+    "state": "absent",
+    "trigger": 162.43
   },
   "BA::inverse_head_shoulders": {
     "invalid_below": 204.83075,
@@ -1255,15 +1256,15 @@
     "trigger": 751.5
   },
   "DDOG::ascending_triangle": {
-    "invalid_below": 170.5823,
-    "state": "absent",
-    "trigger": 188.6
+    "invalid_below": 177.48714999999999,
+    "state": "forming",
+    "trigger": 208.55
   },
   "DDOG::breakout_retest_hold": {
-    "invalid_below": 197.11395,
-    "monitored_until": "2026-12-29T21:00:00+00:00",
+    "invalid_below": 191.4363,
+    "monitored_until": "2027-01-05T21:00:00+00:00",
     "state": "setup",
-    "trigger": 198.7999
+    "trigger": 195.22
   },
   "DDOG::bull_flag": {
     "invalid_below": 162.86974999999998,
@@ -1278,14 +1279,14 @@
     "trigger": 280.7
   },
   "DDOG::double_bottom": {
-    "invalid_below": 175.32999999999998,
-    "monitored_until": "2026-12-29T21:00:00+00:00",
-    "state": "setup",
-    "trigger": 195.22
+    "invalid_below": 190.46945,
+    "monitored_until": null,
+    "state": "absent",
+    "trigger": 207.23
   },
   "DDOG::high_tight_pullback": {
-    "invalid_below": 196.11842499999997,
-    "state": "candidate",
+    "invalid_below": 190.46945,
+    "state": "forming",
     "trigger": 208.55
   },
   "DDOG::vcp": {
@@ -1495,19 +1496,25 @@
     "state": "invalidated",
     "trigger": 120.7599
   },
+  "FLY::breakout_retest_hold": {
+    "invalid_below": 19.5822,
+    "monitored_until": "2027-01-05T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 19.9
+  },
   "FLY::bull_flag": {
-    "invalid_below": 20.074299999999997,
+    "invalid_below": 19.4833,
     "state": "forming",
     "trigger": 22.8
   },
   "FLY::double_bottom": {
-    "invalid_below": 17.8876,
+    "invalid_below": 19.1622885,
     "last_alert_at": "2026-06-05T16:34:26.987711+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
-    "monitored_until": "2027-01-04T21:00:00+00:00",
-    "state": "setup",
-    "trigger": 19.9
+    "monitored_until": null,
+    "state": "absent",
+    "trigger": 22.8
   },
   "FLY::high_tight_pullback": {
     "invalid_below": 20.7441985,
@@ -2098,10 +2105,10 @@
     "trigger": 14.7737
   },
   "JCI::ascending_triangle": {
-    "invalid_below": 135.142,
+    "invalid_below": 136.915,
     "monitored_until": null,
     "state": "forming",
-    "trigger": 146.09
+    "trigger": 143.565
   },
   "JCI::base_on_base": {
     "invalid_below": 124.02135,
@@ -2110,27 +2117,27 @@
     "trigger": 141.45
   },
   "JCI::breakout_retest_hold": {
-    "invalid_below": 137.273499,
-    "monitored_until": "2026-12-28T21:00:00+00:00",
+    "invalid_below": 137.60999999999999,
+    "monitored_until": "2027-01-05T21:00:00+00:00",
     "state": "setup",
     "trigger": 139.64
   },
   "JCI::bull_flag": {
-    "invalid_below": 136.5801985,
+    "invalid_below": 136.915,
     "state": "forming",
-    "trigger": 141.665
+    "trigger": 143.565
   },
   "JCI::cup_with_handle": {
-    "invalid_below": 134.1964,
+    "invalid_below": 136.915,
     "monitored_until": null,
     "state": "absent",
-    "trigger": 147.25
+    "trigger": 143.565
   },
   "JCI::double_bottom": {
-    "invalid_below": 130.47310000000002,
-    "monitored_until": "2026-12-28T21:00:00+00:00",
-    "state": "setup",
-    "trigger": 139.64
+    "invalid_below": 131.2808,
+    "monitored_until": null,
+    "state": "forming",
+    "trigger": 143.565
   },
   "JCI::inverse_head_shoulders": {
     "invalid_below": 129.3502,
@@ -2603,25 +2610,31 @@
     "state": "absent",
     "trigger": 1491.64
   },
+  "MPWR::breakout_retest_hold": {
+    "invalid_below": 1368.02358,
+    "monitored_until": "2027-01-05T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 1377.545
+  },
   "MPWR::bull_flag": {
-    "invalid_below": 1227.4380500000002,
+    "invalid_below": 1361.11437,
     "monitored_until": null,
     "state": "absent",
-    "trigger": 1309.44
+    "trigger": 1545.9299
   },
   "MPWR::cup_with_handle": {
-    "invalid_below": 981.06985,
-    "state": "extended",
-    "trigger": 1127.74
+    "invalid_below": 1361.11437,
+    "state": "absent",
+    "trigger": 1545.9299
   },
   "MPWR::double_bottom": {
-    "invalid_below": 1277.6595555,
+    "invalid_below": 1361.11437,
     "last_alert_at": "2026-05-18T16:51:48.456017+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
-    "state": "extended",
-    "trigger": 1386.51
+    "state": "candidate",
+    "trigger": 1457.81
   },
   "MPWR::high_tight_pullback": {
     "invalid_below": 1270.65,
@@ -2815,12 +2828,12 @@
     "trigger": 1108.0
   },
   "MU::double_bottom": {
-    "invalid_below": 706.3632,
+    "invalid_below": 739.8335,
     "last_alert_at": "2026-07-03T19:53:03.291706+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
-    "state": "absent",
+    "state": "forming",
     "trigger": 849.65
   },
   "MU::high_tight_pullback": {
@@ -3165,6 +3178,11 @@
     "state": "absent",
     "trigger": 275.92
   },
+  "NXPI::cup_with_handle": {
+    "invalid_below": 253.8148,
+    "state": "candidate",
+    "trigger": 275.92
+  },
   "NXPI::double_bottom": {
     "invalid_below": 244.2997,
     "monitored_until": null,
@@ -3386,7 +3404,7 @@
     "trigger": 144.1776
   },
   "PANW::ascending_triangle": {
-    "invalid_below": 472.10065000000003,
+    "invalid_below": 476.33615,
     "state": "candidate",
     "trigger": 503.5
   },
@@ -3398,7 +3416,7 @@
   },
   "PANW::double_bottom": {
     "invalid_below": 472.10065000000003,
-    "state": "candidate",
+    "state": "forming",
     "trigger": 501.66
   },
   "PANW::high_tight_pullback": {
@@ -3506,8 +3524,8 @@
   },
   "PLTR::cup_with_handle": {
     "invalid_below": 170.51335,
-    "monitored_until": "2026-12-28T21:00:00+00:00",
-    "state": "setup",
+    "monitored_until": null,
+    "state": "extended",
     "trigger": 192.22
   },
   "PLTR::double_bottom": {
@@ -3520,9 +3538,9 @@
     "trigger": 192.22
   },
   "PLTR::high_tight_pullback": {
-    "invalid_below": 171.6658,
-    "state": "absent",
-    "trigger": 184.8851
+    "invalid_below": 198.97,
+    "state": "forming",
+    "trigger": 210.97
   },
   "PLTR::inverse_head_shoulders": {
     "invalid_below": 166.3665,
@@ -3797,10 +3815,10 @@
     "trigger": 124.96
   },
   "SBGSY::ascending_triangle": {
-    "invalid_below": 48.343799999999995,
-    "monitored_until": null,
-    "state": "invalidated",
-    "trigger": 51.59
+    "invalid_below": 46.1965,
+    "monitored_until": "2027-01-05T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 50.07
   },
   "SBGSY::base_on_base": {
     "invalid_below": 64.80315,
@@ -3824,10 +3842,10 @@
     "trigger": 68.12
   },
   "SBGSY::double_bottom": {
-    "invalid_below": 47.797125,
-    "monitored_until": null,
-    "state": "absent",
-    "trigger": 50.1995
+    "invalid_below": 47.03375,
+    "monitored_until": "2027-01-05T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 50.07
   },
   "SBGSY::high_tight_pullback": {
     "invalid_below": 65.5222,
@@ -4169,7 +4187,8 @@
   },
   "TMUS::ascending_triangle": {
     "invalid_below": 150.08445,
-    "state": "absent",
+    "monitored_until": "2027-01-05T21:00:00+00:00",
+    "state": "setup",
     "trigger": 170.25
   },
   "TMUS::breakout_retest_hold": {
@@ -4193,8 +4212,8 @@
   },
   "TMUS::double_bottom": {
     "invalid_below": 157.34252099999998,
-    "monitored_until": null,
-    "state": "absent",
+    "monitored_until": "2027-01-05T21:00:00+00:00",
+    "state": "setup",
     "trigger": 169.925
   },
   "TMUS::high_tight_pullback": {
@@ -4464,7 +4483,7 @@
   },
   "TXN::ascending_triangle": {
     "invalid_below": 279.59225000000004,
-    "state": "absent",
+    "state": "forming",
     "trigger": 300.13
   },
   "TXN::base_on_base": {
@@ -4474,7 +4493,7 @@
   },
   "TXN::breakout_retest_hold": {
     "invalid_below": 281.0115,
-    "monitored_until": "2027-01-04T21:00:00+00:00",
+    "monitored_until": "2027-01-05T21:00:00+00:00",
     "state": "setup",
     "trigger": 284.33
   },
@@ -4485,13 +4504,13 @@
     "trigger": 289.305
   },
   "TXN::cup_with_handle": {
-    "invalid_below": 265.4772,
-    "state": "forming",
-    "trigger": 297.61
+    "invalid_below": 279.59225000000004,
+    "state": "absent",
+    "trigger": 300.34
   },
   "TXN::double_bottom": {
     "invalid_below": 279.59225000000004,
-    "state": "candidate",
+    "state": "forming",
     "trigger": 300.13
   },
   "TXN::high_tight_pullback": {
