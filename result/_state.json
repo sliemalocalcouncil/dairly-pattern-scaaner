@@ -277,14 +277,14 @@
   },
   "AMPX::breakout_retest_hold": {
     "invalid_below": 7.8012,
-    "monitored_until": "2027-01-05T21:00:00+00:00",
+    "monitored_until": "2027-01-07T21:00:00+00:00",
     "state": "setup",
     "trigger": 7.915
   },
   "AMPX::bull_flag": {
     "invalid_below": 7.7618,
     "state": "forming",
-    "trigger": 9.225
+    "trigger": 8.91
   },
   "AMPX::double_bottom": {
     "invalid_below": 7.0329,
@@ -618,19 +618,24 @@
     "trigger": 171.11
   },
   "AVGO::ascending_triangle": {
-    "invalid_below": 317.958,
-    "state": "forming",
-    "trigger": 403.0
+    "invalid_below": 344.794325,
+    "state": "candidate",
+    "trigger": 405.65
   },
   "AVGO::base_on_base": {
     "invalid_below": 330.7774795,
     "state": "forming",
     "trigger": 380.84
   },
+  "AVGO::breakout_retest_hold": {
+    "invalid_below": 393.9804,
+    "state": "candidate",
+    "trigger": 398.02
+  },
   "AVGO::bull_flag": {
-    "invalid_below": 322.883,
+    "invalid_below": 391.9906,
     "state": "forming",
-    "trigger": 369.82
+    "trigger": 405.65
   },
   "AVGO::cup_with_handle": {
     "invalid_below": 382.6725,
@@ -639,13 +644,13 @@
     "trigger": 432.73
   },
   "AVGO::double_bottom": {
-    "invalid_below": 332.74285,
+    "invalid_below": 372.9801,
     "last_alert_at": "2026-06-09T16:41:20.279448+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
-    "state": "extended",
-    "trigger": 366.17
+    "state": "forming",
+    "trigger": 401.18
   },
   "AVGO::high_tight_pullback": {
     "invalid_below": 372.9801,
@@ -1548,12 +1553,12 @@
     "trigger": 125.11
   },
   "FTNT::bull_flag": {
-    "invalid_below": 122.534,
+    "invalid_below": 203.0282,
     "last_alert_at": "2026-05-19T21:05:35.207515+00:00",
     "last_alert_score": 70.97,
     "last_alert_type": "watch",
-    "state": "absent",
-    "trigger": 139.03
+    "state": "forming",
+    "trigger": 209.69
   },
   "FTNT::cup_with_handle": {
     "invalid_below": 163.01749999999998,
@@ -1562,10 +1567,10 @@
     "trigger": 186.37
   },
   "FTNT::double_bottom": {
-    "invalid_below": 122.534,
-    "monitored_until": null,
-    "state": "forming",
-    "trigger": 139.03
+    "invalid_below": 190.2035,
+    "monitored_until": "2027-01-07T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 204.5
   },
   "FTNT::high_tight_pullback": {
     "invalid_below": 191.62189999999998,
@@ -1719,7 +1724,7 @@
   "GLW::bull_flag": {
     "invalid_below": 102.1642,
     "state": "absent",
-    "trigger": 112.25
+    "trigger": 109.8999
   },
   "GLW::cup_with_handle": {
     "invalid_below": 137.162432,
@@ -1728,7 +1733,7 @@
     "trigger": 157.57
   },
   "GLW::double_bottom": {
-    "invalid_below": 98.92355,
+    "invalid_below": 103.435835,
     "last_alert_at": "2026-07-03T17:48:00.999709+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
@@ -1747,10 +1752,10 @@
     "trigger": 206.99
   },
   "GLW::vcp": {
-    "invalid_below": 147.0211985,
+    "invalid_below": 102.1642,
     "monitored_until": null,
-    "state": "invalidated",
-    "trigger": 160.709
+    "state": "forming",
+    "trigger": 112.25
   },
   "GRMN::ascending_triangle": {
     "invalid_below": 272.34265,
@@ -1870,15 +1875,15 @@
     "trigger": 62.2
   },
   "HPE::breakout_retest_hold": {
-    "invalid_below": 47.61405,
-    "monitored_until": "2026-12-30T21:00:00+00:00",
+    "invalid_below": 48.5991,
+    "monitored_until": "2027-01-07T21:00:00+00:00",
     "state": "setup",
-    "trigger": 48.3
+    "trigger": 49.07
   },
   "HPE::bull_flag": {
-    "invalid_below": 36.4844,
+    "invalid_below": 48.35365,
     "state": "absent",
-    "trigger": 51.0
+    "trigger": 51.34
   },
   "HPE::cup_with_handle": {
     "invalid_below": 23.5021,
@@ -1886,13 +1891,13 @@
     "trigger": 25.7
   },
   "HPE::double_bottom": {
-    "invalid_below": 45.901,
+    "invalid_below": 47.07315,
     "last_alert_at": "2026-07-03T21:23:02.603770+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
-    "monitored_until": "2027-01-05T21:00:00+00:00",
-    "state": "setup",
-    "trigger": 49.07
+    "monitored_until": null,
+    "state": "absent",
+    "trigger": 51.34
   },
   "HPE::high_tight_pullback": {
     "invalid_below": 46.068450000000006,
@@ -2086,6 +2091,12 @@
     "state": "forming",
     "trigger": 16.82
   },
+  "IREN::breakout_retest_hold": {
+    "invalid_below": 13.7214,
+    "monitored_until": "2027-01-07T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 13.84
+  },
   "IREN::bull_flag": {
     "invalid_below": 11.6624,
     "state": "absent",
@@ -2106,9 +2117,9 @@
     "trigger": 14.535
   },
   "IREN::high_tight_pullback": {
-    "invalid_below": 13.44525,
+    "invalid_below": 13.652099999999999,
     "state": "forming",
-    "trigger": 14.7737
+    "trigger": 15.19
   },
   "JCI::ascending_triangle": {
     "invalid_below": 136.915,
@@ -2439,18 +2450,18 @@
     "trigger": 11.63
   },
   "LUNR::breakout_retest_hold": {
-    "invalid_below": 9.248975999999999,
+    "invalid_below": 9.207,
     "last_alert_at": "2026-05-18T16:52:49.998710+00:00",
     "last_alert_score": 0.0,
     "last_alert_type": "invalidated",
-    "monitored_until": "2027-01-06T21:00:00+00:00",
-    "state": "setup",
+    "monitored_until": null,
+    "state": "forming",
     "trigger": 9.325
   },
   "LUNR::bull_flag": {
-    "invalid_below": 9.202264,
+    "invalid_below": 9.1605,
     "state": "forming",
-    "trigger": 11.5815
+    "trigger": 11.355
   },
   "LUNR::double_bottom": {
     "invalid_below": 8.904399999999999,
@@ -2473,14 +2484,20 @@
     "trigger": 9.38
   },
   "MCHP::ascending_triangle": {
-    "invalid_below": 72.21035,
+    "invalid_below": 61.818599999999996,
     "state": "forming",
-    "trigger": 77.74
+    "trigger": 68.09
+  },
+  "MCHP::breakout_retest_hold": {
+    "invalid_below": 65.6172,
+    "monitored_until": "2027-01-07T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 66.72
   },
   "MCHP::bull_flag": {
-    "invalid_below": 52.618700000000004,
-    "state": "absent",
-    "trigger": 62.425
+    "invalid_below": 65.2858,
+    "state": "forming",
+    "trigger": 68.09
   },
   "MCHP::cup_with_handle": {
     "invalid_below": 74.51525000000001,
@@ -2488,13 +2505,13 @@
     "trigger": 85.9658
   },
   "MCHP::double_bottom": {
-    "invalid_below": 56.204100000000004,
+    "invalid_below": 63.956050000000005,
     "last_alert_at": "2026-05-21T19:05:55.800019+00:00",
     "last_alert_score": 54.97,
     "last_alert_type": "invalidated",
-    "monitored_until": "2026-12-28T21:00:00+00:00",
-    "state": "setup",
-    "trigger": 61.11
+    "monitored_until": null,
+    "state": "forming",
+    "trigger": 68.09
   },
   "MCHP::high_tight_pullback": {
     "invalid_below": 78.61285,
@@ -2990,7 +3007,7 @@
   "NOK::bull_flag": {
     "invalid_below": 7.919399999999999,
     "state": "forming",
-    "trigger": 8.43
+    "trigger": 8.35
   },
   "NOK::cup_with_handle": {
     "invalid_below": 7.919399999999999,
@@ -3020,7 +3037,7 @@
   },
   "NOK::vcp": {
     "invalid_below": 7.289000000000001,
-    "monitored_until": "2027-01-06T21:00:00+00:00",
+    "monitored_until": "2027-01-07T21:00:00+00:00",
     "state": "setup",
     "trigger": 8.04
   },
@@ -3601,7 +3618,7 @@
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
-    "state": "breakout_failed",
+    "state": "candidate",
     "trigger": 46.49
   },
   "POWI::high_tight_pullback": {
@@ -3675,18 +3692,18 @@
     "trigger": 60.715
   },
   "RKLB::bull_flag": {
-    "invalid_below": 54.93345,
-    "state": "forming",
-    "trigger": 65.1699
+    "invalid_below": 52.599,
+    "state": "absent",
+    "trigger": 61.66
   },
   "RKLB::double_bottom": {
-    "invalid_below": 53.224475,
+    "invalid_below": 52.8157,
     "last_alert_at": "2026-06-01T22:23:16.954906+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
     "state": "absent",
-    "trigger": 65.1699
+    "trigger": 58.46
   },
   "RKLB::high_tight_pullback": {
     "invalid_below": 59.56295,
@@ -4338,20 +4355,20 @@
     "trigger": 430.495
   },
   "TSLA::breakout_retest_hold": {
-    "invalid_below": 388.7928,
-    "monitored_until": null,
-    "state": "candidate",
-    "trigger": 393.6
+    "invalid_below": 375.9822,
+    "monitored_until": "2027-01-07T21:00:00+00:00",
+    "state": "setup",
+    "trigger": 381.13
   },
   "TSLA::bull_flag": {
-    "invalid_below": 376.9398,
-    "state": "forming",
-    "trigger": 406.2
+    "invalid_below": 374.08329999999995,
+    "state": "absent",
+    "trigger": 399.5
   },
   "TSLA::cup_with_handle": {
-    "invalid_below": 346.0502985,
-    "state": "absent",
-    "trigger": 384.04
+    "invalid_below": 374.08329999999995,
+    "state": "forming",
+    "trigger": 406.2
   },
   "TSLA::double_bottom": {
     "invalid_below": 367.07502500000004,
@@ -5003,7 +5020,7 @@
     "trigger": 363.9499
   },
   "ZETA::ascending_triangle": {
-    "invalid_below": 35.3615,
+    "invalid_below": 35.2827,
     "monitored_until": null,
     "state": "absent",
     "trigger": 39.34
@@ -5024,13 +5041,13 @@
     "trigger": 35.86
   },
   "ZETA::cup_with_handle": {
-    "invalid_below": 35.3615,
+    "invalid_below": 35.2827,
     "monitored_until": null,
     "state": "candidate",
     "trigger": 39.34
   },
   "ZETA::double_bottom": {
-    "invalid_below": 35.3615,
+    "invalid_below": 35.2827,
     "last_alert_at": "2026-05-12T16:27:00.691155+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
@@ -5039,9 +5056,9 @@
     "trigger": 38.6
   },
   "ZETA::high_tight_pullback": {
-    "invalid_below": 35.3615,
+    "invalid_below": 35.2827,
     "state": "absent",
-    "trigger": 39.34
+    "trigger": 38.79
   },
   "ZETA::vcp": {
     "invalid_below": 28.92945,
