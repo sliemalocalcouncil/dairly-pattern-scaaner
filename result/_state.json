@@ -359,13 +359,13 @@
     "trigger": 84.9052
   },
   "APH::cup_with_handle": {
-    "invalid_below": 76.539425,
+    "invalid_below": 75.16535,
     "monitored_until": null,
     "state": "forming",
-    "trigger": 81.65
+    "trigger": 80.36
   },
   "APH::double_bottom": {
-    "invalid_below": 71.905,
+    "invalid_below": 75.30325,
     "last_alert_at": "2026-05-08T15:47:09.796808+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
@@ -713,14 +713,14 @@
     "trigger": 40.5
   },
   "AXTI::bull_flag": {
-    "invalid_below": 32.16025,
+    "invalid_below": 31.05705,
     "state": "absent",
-    "trigger": 41.7499
+    "trigger": 37.345
   },
   "AXTI::double_bottom": {
-    "invalid_below": 30.840349999999997,
+    "invalid_below": 30.97825,
     "monitored_until": null,
-    "state": "absent",
+    "state": "forming",
     "trigger": 41.7499
   },
   "AXTI::high_tight_pullback": {
@@ -735,13 +735,13 @@
     "trigger": 83.9794
   },
   "BA::ascending_triangle": {
-    "invalid_below": 180.6293,
+    "invalid_below": 157.21585000000002,
     "last_alert_at": "2026-07-30T19:59:05.652578+00:00",
     "last_alert_score": 0.0,
     "last_alert_type": "failed",
     "monitored_until": null,
     "state": "forming",
-    "trigger": 192.67
+    "trigger": 162.86
   },
   "BA::bull_flag": {
     "invalid_below": 186.60834849999998,
@@ -2568,9 +2568,9 @@
     "trigger": 263.78
   },
   "MOD::ascending_triangle": {
-    "invalid_below": 248.2791,
-    "state": "candidate",
-    "trigger": 254.36
+    "invalid_below": 249.17544999999998,
+    "state": "forming",
+    "trigger": 253.99
   },
   "MOD::base_on_base": {
     "invalid_below": 170.2474,
@@ -2612,13 +2612,13 @@
   },
   "MOD::tight_consolidation": {
     "invalid_below": 248.0427,
-    "state": "candidate",
-    "trigger": 254.36
+    "state": "forming",
+    "trigger": 253.99
   },
   "MOD::vcp": {
     "invalid_below": 248.0427,
     "monitored_until": null,
-    "state": "candidate",
+    "state": "forming",
     "trigger": 254.36
   },
   "MPWR::ascending_triangle": {
@@ -3020,7 +3020,7 @@
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
-    "state": "forming",
+    "state": "absent",
     "trigger": 8.43
   },
   "NOK::high_tight_pullback": {
@@ -3037,7 +3037,7 @@
   },
   "NOK::vcp": {
     "invalid_below": 7.289000000000001,
-    "monitored_until": "2027-01-07T21:00:00+00:00",
+    "monitored_until": "2027-01-08T21:00:00+00:00",
     "state": "setup",
     "trigger": 8.04
   },
@@ -3599,8 +3599,8 @@
     "last_alert_score": 0.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
-    "state": "absent",
-    "trigger": 46.32
+    "state": "forming",
+    "trigger": 46.69
   },
   "POWI::base_on_base": {
     "invalid_below": 63.512800000000006,
@@ -3608,18 +3608,18 @@
     "trigger": 74.92
   },
   "POWI::bull_flag": {
-    "invalid_below": 43.339999999999996,
-    "state": "absent",
-    "trigger": 46.49
+    "invalid_below": 44.15755,
+    "state": "forming",
+    "trigger": 46.69
   },
   "POWI::double_bottom": {
-    "invalid_below": 43.339999999999996,
+    "invalid_below": 44.0098,
     "last_alert_at": "2026-06-05T19:01:37.497869+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
-    "state": "candidate",
-    "trigger": 46.49
+    "state": "forming",
+    "trigger": 46.69
   },
   "POWI::high_tight_pullback": {
     "invalid_below": 42.2762,
@@ -5036,24 +5036,24 @@
     "trigger": 33.17
   },
   "ZETA::bull_flag": {
-    "invalid_below": 32.9975,
+    "invalid_below": 35.2827,
     "state": "absent",
-    "trigger": 35.86
+    "trigger": 38.6
   },
   "ZETA::cup_with_handle": {
     "invalid_below": 35.2827,
     "monitored_until": null,
-    "state": "candidate",
+    "state": "forming",
     "trigger": 39.34
   },
   "ZETA::double_bottom": {
-    "invalid_below": 35.2827,
+    "invalid_below": 35.607749999999996,
     "last_alert_at": "2026-05-12T16:27:00.691155+00:00",
     "last_alert_score": 40.0,
     "last_alert_type": "invalidated",
     "monitored_until": null,
-    "state": "candidate",
-    "trigger": 38.6
+    "state": "forming",
+    "trigger": 38.77
   },
   "ZETA::high_tight_pullback": {
     "invalid_below": 35.2827,
